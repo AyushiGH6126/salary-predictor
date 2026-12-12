@@ -30,10 +30,7 @@ python -m streamlit run app/app.py
 - RMSE: ~21,360
 - R² Score: 0.84
 
-*Results are from an initial random train-test split and may be optimistic due to repeated records in the dataset.*
-
 ## Live Demo
 Coming soon!
 
----
 Built by Ayushi using Python and Scikit-learn.
