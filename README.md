@@ -31,6 +31,6 @@ python -m streamlit run app/app.py
 - R² Score: 0.84
 
 ## Live Demo
-Coming soon!
+https://salaryscope-ayushi.streamlit.app/
 
 Built by Ayushi using Python and Scikit-learn.
